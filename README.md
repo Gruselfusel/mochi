@@ -6,11 +6,15 @@ Hier findest du die signierte Firmware für Mochi auf dem Waveshare ESP32-S3-Tou
 
 ## Mit der Windows-Bridge
 
-Ab Version 0.7.7 prüft die gekoppelte Bridge beim Start und anschließend jede Stunde, ob es eine neue stabile Firmware gibt. Aktiviere **Mit Windows starten**, damit die Prüfung bei der Anmeldung beginnt. Mochi und der PC müssen für die Installation im selben Heimnetz erreichbar sein.
+Ab Version 0.7.7 prüft die gekoppelte Bridge beim Start und anschließend stündlich, ob eine neue stabile Firmware verfügbar ist. Mit **Updates suchen** kannst du die Prüfung jederzeit selbst starten. Lass Mochi am Strom und verbinde PC und Mochi mit demselben Heimnetz.
 
-- **Benachrichtigung** · Öffne die Windows-Meldung und wähle **Jetzt installieren**. Die Bridge lädt das Update und spielt es per WLAN auf Mochi.
-- **Automatische Installation** · Aktiviere **Mochi automatisch aktualisieren**. Die Bridge übernimmt das Update auch im minimierten Fenster. Die Windows-App hat einen eigenen Schalter **Bridge automatisch aktualisieren**.
-- **Sofort prüfen** · Mit **Updates suchen** kannst du jederzeit selbst nachsehen.
+**Ab Bridge 0.7.8 sind automatische Updates bei der Ersteinrichtung eingeschaltet.** Bei bestehenden Kopplungen bleiben die gespeicherten Schalterstellungen erhalten. Du findest sie in der Übersicht unter **Updates**.
+
+- **Mit Windows starten** öffnet die Bridge bei der Anmeldung minimiert.
+- **Mochi automatisch aktualisieren** lädt neue signierte Firmware von GitHub und installiert sie per WLAN ohne weitere Bestätigung. Wenn der Schalter aus ist, kannst du die Windows-Benachrichtigung öffnen und **Jetzt installieren** wählen.
+- **Bridge automatisch aktualisieren** installiert die neue Windows-App vom gekoppelten Mochi, sobald die Bridge minimiert ist. Die App startet anschließend im Hintergrund neu.
+
+Die flüssigere Ladeanimation aus Firmware 0.8.11 erscheint beim nächsten WLAN-Update, das von dieser oder einer neueren Version aus startet. Während einer WLAN-Pause bewegen sich Mochi und die Sterne weiter. Der Ring hält beim letzten bestätigten Schreibstand an. Für eine ruhige Anzeige aktiviere **Bewegung reduzieren** in der Werkstatt.
 
 ## Erstes Update mit einer älteren Bridge
 
